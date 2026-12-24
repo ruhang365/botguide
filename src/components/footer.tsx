@@ -10,7 +10,6 @@ const ecosystem = [
 
 const tools = [
   { label: "AI 订阅后悔药", href: "https://sub.ruhang365.cn" },
-  { label: "Agent 学习", href: "https://adpc.ruhang365.cn" },
   { label: "BotSkills 集合", href: "https://botskills.ruhang365.cn" },
   { label: "BotGuide 指南", href: "https://botguide.ruhang365.cn" },
   { label: "AiCoding 指南", href: "https://ruhangcodeguide.ruhang365.cn" },

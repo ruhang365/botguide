@@ -34,12 +34,6 @@ const ecosystem = [
     tag: "省钱",
   },
   {
-    name: "Agent 学习",
-    desc: "AI Agent 学习中心",
-    href: "https://adpc.ruhang365.cn",
-    tag: "Agent",
-  },
-  {
     name: "BotSkills 集合",
     desc: "AI Agent 技能集合",
     href: "https://botskills.ruhang365.cn",
